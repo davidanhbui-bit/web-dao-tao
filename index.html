@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quân Đào Tạo – Khóa học kỹ năng thực chiến</title>
+  <meta name="description" content="Quân Đào Tạo – các khóa học thực tế, học phí hợp lý, đăng ký nhanh.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <nav class="nav">
+      <a href="#" class="logo">Quân Đào Tạo</a>
+      <a href="#dang-ky" class="nav-cta">Đăng ký</a>
+    </nav>
+    <div class="hero-content">
+      <h1>Quân Đào Tạo</h1>
+      <p class="slogan">Học thật – Làm thật – Thành công thật</p>
+      <a href="#khoa-hoc" class="btn btn-light">Xem khóa học</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="khoa-hoc" class="section">
+      <h2 class="section-title">Các khóa học</h2>
+      <p class="section-sub">Chọn khóa học phù hợp với mục tiêu của bạn</p>
+
+      <div class="courses">
+        <article class="card">
+          <span class="badge">Cơ bản</span>
+          <h3>Tin học văn phòng</h3>
+          <ul class="info">
+            <li><span>Thời lượng</span><strong>6 tuần</strong></li>
+            <li><span>Học phí</span><strong class="price">1.500.000đ</strong></li>
+          </ul>
+          <a href="#dang-ky" class="btn">Đăng ký ngay</a>
+        </article>
+
+        <article class="card card-featured">
+          <span class="badge">Phổ biến</span>
+          <h3>Thiết kế web cơ bản</h3>
+          <ul class="info">
+            <li><span>Thời lượng</span><strong>8 tuần</strong></li>
+            <li><span>Học phí</span><strong class="price">3.000.000đ</strong></li>
+          </ul>
+          <a href="#dang-ky" class="btn">Đăng ký ngay</a>
+        </article>
+
+        <article class="card">
+          <span class="badge">Nâng cao</span>
+          <h3>Marketing online</h3>
+          <ul class="info">
+            <li><span>Thời lượng</span><strong>10 tuần</strong></li>
+            <li><span>Học phí</span><strong class="price">4.500.000đ</strong></li>
+          </ul>
+          <a href="#dang-ky" class="btn">Đăng ký ngay</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="dang-ky" class="section section-alt">
+      <h2 class="section-title">Đăng ký học</h2>
+      <p class="section-sub">Để lại thông tin, chúng tôi sẽ liên hệ tư vấn trong 24 giờ</p>
+
+      <form class="form" action="#" method="post">
+        <label for="ho-ten">Họ và tên</label>
+        <input type="text" id="ho-ten" name="ho_ten" placeholder="Nguyễn Văn A" autocomplete="name" required>
+
+        <label for="so-dien-thoai">Số điện thoại</label>
+        <input type="tel" id="so-dien-thoai" name="so_dien_thoai" placeholder="0912 345 678"
+               autocomplete="tel" inputmode="tel" pattern="[0-9 +]{9,15}" required>
+
+        <label for="khoa-hoc-chon">Khóa muốn học</label>
+        <select id="khoa-hoc-chon" name="khoa_hoc" required>
+          <option value="" disabled selected>-- Chọn khóa học --</option>
+          <option value="tin-hoc-van-phong">Tin học văn phòng (6 tuần – 1.500.000đ)</option>
+          <option value="thiet-ke-web">Thiết kế web cơ bản (8 tuần – 3.000.000đ)</option>
+          <option value="marketing-online">Marketing online (10 tuần – 4.500.000đ)</option>
+        </select>
+
+        <button type="submit" class="btn btn-block">Gửi đăng ký</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-name">Quân Đào Tạo</p>
+    <address>
+      Địa chỉ: 123 Đường Nguyễn Trãi, Phường Bến Thành, Quận 1, TP. Hồ Chí Minh<br>
+      Điện thoại: <a href="tel:0900000000">0900 000 000</a>
+    </address>
+    <p class="copy">&copy; 2026 Quân Đào Tạo. Mọi quyền được bảo lưu.</p>
+  </footer>
+
+</body>
+</html>

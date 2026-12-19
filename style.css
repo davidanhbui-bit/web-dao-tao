@@ -1,0 +1,251 @@
+/* ===== Biến màu – chủ đạo xanh dương ===== */
+:root {
+  --blue-900: #0b2a5b;
+  --blue-700: #1446a0;
+  --blue-600: #1a5fd0;
+  --blue-500: #2f7bf5;
+  --blue-100: #e6f0ff;
+  --blue-50:  #f4f8ff;
+  --text:     #1c2738;
+  --muted:    #5b6b82;
+  --white:    #ffffff;
+  --radius:   14px;
+  --shadow:   0 6px 24px rgba(20, 70, 160, 0.12);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a { color: inherit; }
+
+/* ===== Header / Hero ===== */
+.hero {
+  background: linear-gradient(135deg, var(--blue-900), var(--blue-600));
+  color: var(--white);
+  padding: 0 20px 64px;
+}
+
+.nav {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.15rem;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+}
+
+.nav-cta {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 8px 16px;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+}
+.nav-cta:hover { background: rgba(255, 255, 255, 0.15); }
+
+.hero-content {
+  max-width: 720px;
+  margin: 40px auto 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 8vw, 3.6rem);
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.slogan {
+  font-size: clamp(1.05rem, 4vw, 1.35rem);
+  opacity: 0.92;
+  margin-bottom: 28px;
+}
+
+/* ===== Nút ===== */
+.btn {
+  display: inline-block;
+  background: var(--blue-600);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn:hover { background: var(--blue-700); transform: translateY(-1px); }
+.btn:focus-visible { outline: 3px solid var(--blue-500); outline-offset: 2px; }
+
+.btn-light { background: var(--white); color: var(--blue-700); }
+.btn-light:hover { background: var(--blue-100); }
+
+.btn-block { display: block; width: 100%; margin-top: 8px; padding: 14px; }
+
+/* ===== Section chung ===== */
+.section {
+  padding: 56px 20px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.section-alt {
+  max-width: none;
+  background: var(--blue-50);
+}
+
+.section-title {
+  text-align: center;
+  color: var(--blue-900);
+  font-size: clamp(1.6rem, 5vw, 2.1rem);
+}
+
+.section-sub {
+  text-align: center;
+  color: var(--muted);
+  margin: 6px auto 32px;
+  max-width: 520px;
+}
+
+/* ===== Khóa học ===== */
+.courses {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--blue-100);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-featured {
+  border: 2px solid var(--blue-500);
+}
+
+.badge {
+  align-self: flex-start;
+  background: var(--blue-100);
+  color: var(--blue-700);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+.card-featured .badge { background: var(--blue-600); color: var(--white); }
+
+.card h3 {
+  color: var(--blue-900);
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+}
+
+.info {
+  list-style: none;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.info li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--blue-100);
+}
+.info li span { color: var(--muted); }
+.price { color: var(--blue-600); font-size: 1.1rem; }
+
+.card .btn { text-align: center; }
+
+/* ===== Form ===== */
+.form {
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 28px 22px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--blue-900);
+}
+
+.form input,
+.form select {
+  width: 100%;
+  font: inherit;
+  font-size: 16px; /* tránh iOS tự phóng to khi chạm vào ô nhập */
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1.5px solid #cfdcf2;
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--text);
+}
+
+.form input:focus,
+.form select:focus {
+  outline: none;
+  border-color: var(--blue-500);
+  box-shadow: 0 0 0 3px rgba(47, 123, 245, 0.2);
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--blue-900);
+  color: #c9d8f2;
+  text-align: center;
+  padding: 36px 20px;
+  font-size: 0.95rem;
+}
+
+.footer-name {
+  color: var(--white);
+  font-weight: 800;
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.footer address { font-style: normal; line-height: 1.8; }
+.footer address a { color: var(--white); }
+
+.copy {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* ===== Màn hình lớn hơn ===== */
+@media (min-width: 720px) {
+  .courses { grid-template-columns: repeat(3, 1fr); }
+  .card-featured { transform: translateY(-8px); }
+  .hero { padding-bottom: 96px; }
+  .form { padding: 36px 32px; }
+}
